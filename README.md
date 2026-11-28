@@ -7,7 +7,7 @@ It is heavily inspired by [Gravitational Combat](https://web.archive.org/web/200
 
 The game is played with the display on a TV or projector and each participant connected via telnet (with a laptop or smartphone). 
 
-Hint: NewtonWars assumes vsync is enabled. If it is running way too fast on your system, you can use the throttle argument to slow it down (set to 16 for example).
+Hint: NewtonWars assumes vsync is enabled. If it is running way too fast on your system, you can use the throttle argument to slow it down (set to 16 for example), or use `wallclock 1` to pace it on a 60 Hz wall clock instead (also fixes the game running far too fast on macOS while the window is hidden or minimized).
 
 
 Milestones
