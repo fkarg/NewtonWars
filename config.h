@@ -24,6 +24,7 @@ typedef struct
    int numDebrisParticles;
    double debrisSpeed;
    char sendPlanets;
+   int wallclock;
    /* debug options */
    int fastmode;
    int throttle;
